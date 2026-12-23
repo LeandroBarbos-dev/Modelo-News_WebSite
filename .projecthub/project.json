@@ -1,0 +1,18 @@
+{
+  "displayName": "Modelo-News_WebSite",
+  "description": "",
+  "color": "#14b8a6",
+  "icon": "🌐",
+  "banner": "linear-gradient(135deg, #312e81 0%, #6366f1 50%, #ec4899 100%)",
+  "status": "active",
+  "tags": [
+    "Node.js",
+    "React",
+    "Next.js",
+    "Tailwind",
+    "TypeScript"
+  ],
+  "runCommand": "",
+  "primaryEditor": "",
+  "secondaryEditor": ""
+}

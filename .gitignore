@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Next.js build & cache
+.next/
+out/
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Environment variables
+.env
+.env*.local
+
+# Local runtime database & user uploads
+data/
+public/uploads/
